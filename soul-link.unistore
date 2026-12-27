@@ -6,7 +6,7 @@
   "file": "soul-link.unistore",
   "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/soul-link.unistore",
   "version": 3,
-  "revision": 2
+  "revision": 3
  },
  "storeContent": [
   {
@@ -14,8 +14,8 @@
     "title": "Pokemon Ultra-Lune",
     "author": "Soul Link",
     "description": "Mise a jour du plugin Soul Link pour Pokemon Ultra-Lune.",
-    "version": "15",
-    "last_updated": "2026-12-27 at 21:45 (UTC)",
+    "version": "16",
+    "last_updated": "2026-12-27 at 22:30 (UTC)",
     "category": [
      "utility"
     ],
@@ -26,22 +26,22 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 15": {
+   "1 - Installer la version 16": {
+    "size": "1343 KiB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r16.3gx",
+      "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
+     }
+    ]
+   },
+   "2 - Revenir a la version 15": {
     "size": "1324 KiB",
     "script": [
      {
       "type": "downloadFile",
       "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r15.3gx",
-      "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
-     }
-    ]
-   },
-   "2 - Revenir a la version 13": {
-    "size": "1319 KiB",
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r13.3gx",
       "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
      }
     ]
@@ -52,8 +52,8 @@
     "title": "Pokemon Ultra-Soleil",
     "author": "Soul Link",
     "description": "Mise a jour du plugin Soul Link pour Pokemon Ultra-Soleil.",
-    "version": "15",
-    "last_updated": "2026-12-27 at 21:45 (UTC)",
+    "version": "16",
+    "last_updated": "2026-12-27 at 22:30 (UTC)",
     "category": [
      "utility"
     ],
@@ -64,22 +64,22 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 15": {
+   "1 - Installer la version 16": {
+    "size": "1343 KiB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r16.3gx",
+      "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
+     }
+    ]
+   },
+   "2 - Revenir a la version 15": {
     "size": "1324 KiB",
     "script": [
      {
       "type": "downloadFile",
       "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r15.3gx",
-      "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
-     }
-    ]
-   },
-   "2 - Revenir a la version 13": {
-    "size": "1319 KiB",
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r13.3gx",
       "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
      }
     ]
