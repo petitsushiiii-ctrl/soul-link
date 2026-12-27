@@ -1,0 +1,89 @@
+{
+ "storeInfo": {
+  "title": "Soul Link",
+  "author": "Soul Link",
+  "description": "Mises a jour du Soul Link",
+  "file": "soul-link.unistore",
+  "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/soul-link.unistore",
+  "version": 3,
+  "revision": 1
+ },
+ "storeContent": [
+  {
+   "info": {
+    "title": "Pokemon Ultra-Lune",
+    "author": "Soul Link",
+    "description": "Mise a jour du plugin Soul Link pour Pokemon Ultra-Lune.",
+    "version": "14",
+    "last_updated": "2026-12-27 at 21:00 (UTC)",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "license": "",
+    "stars": 0,
+    "title_ids": []
+   },
+   "1 - Installer la version 14": {
+    "size": "1322 KiB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r14.3gx",
+      "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
+     }
+    ]
+   },
+   "2 - Revenir a la version 13": {
+    "size": "1319 KiB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r13.3gx",
+      "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Pokemon Ultra-Soleil",
+    "author": "Soul Link",
+    "description": "Mise a jour du plugin Soul Link pour Pokemon Ultra-Soleil.",
+    "version": "14",
+    "last_updated": "2026-12-27 at 21:00 (UTC)",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "license": "",
+    "stars": 0,
+    "title_ids": []
+   },
+   "1 - Installer la version 14": {
+    "size": "1322 KiB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r14.3gx",
+      "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
+     }
+    ]
+   },
+   "2 - Revenir a la version 13": {
+    "size": "1319 KiB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r13.3gx",
+      "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
+     }
+    ]
+   }
+  }
+ ]
+}
