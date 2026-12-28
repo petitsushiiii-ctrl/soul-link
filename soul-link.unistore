@@ -6,17 +6,17 @@
   "file": "soul-link.unistore",
   "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/soul-link.unistore",
   "version": 3,
-  "revision": 7
+  "revision": 8
  },
  "storeContent": [
   {
    "info": {
     "title": "Pokemon Ultra-Lune",
     "author": "Soul Link Chromatique",
-    "description": "Lier deux Pok\u00e9mon \u00e0 la main quand un surnom a \u00e9t\u00e9 oubli\u00e9, et les infos ne clignotent plus pendant les \u00e9crans noirs.\n\nSauvegarde ton jeu, installe, puis relance-le. La 18.1 et la 18 marchent ensemble.",
-    "releasenotes": "Version 18.1\n\n- Surnom oubli\u00e9 ? SELECT, Corriger la partie, Lier \u00e0 la main\n- Plus de clignotement pendant les chargements et les \u00e9crans noirs\n- Au d\u00e9marrage, les infos attendent que le jeu tourne bien\n- Le reste est comme en version 18",
-    "version": "18.1",
-    "last_updated": "2026-12-28 at 12:03 (UTC)",
+    "description": "La grosse version : pacte obligatoire, 4 captures par \u00e9tape, dresseurs qui s'adaptent \u00e0 votre \u00e9quipe, vrais duels anim\u00e9s, 30 troph\u00e9es et nouveau d\u00e9part apr\u00e8s un wipe.\n\nSauvegarde ton jeu, installe, puis relance-le. Installez-la tous les deux.",
+    "releasenotes": "Version 19\n\n- Pacte : le 1er Pok\u00e9mon crois\u00e9, ou rien. Rat\u00e9 = zone ferm\u00e9e pour les deux\n- Pacte r\u00e9ussi : \u00e9quipe soign\u00e9e et shiny x2 pendant 15 minutes\n- 4 captures par \u00e9tape, puis les Balls sont bloqu\u00e9es\n- Difficult\u00e9 vivante : les dresseurs s'adaptent \u00e0 votre \u00e9quipe\n- Duels refaits : 7 d\u00e9cors, cam\u00e9ra, attaques anim\u00e9es\n- Apr\u00e8s un wipe : SELECT, Corriger, Repartir\n- Carnet : 30 troph\u00e9es\n- D\u00e9marrage plus doux, plus rien ne clignote pendant les \u00e9crans noirs",
+    "version": "19",
+    "last_updated": "2026-12-28 at 13:19 (UTC)",
     "category": [
      "utility"
     ],
@@ -27,22 +27,22 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 18.1": {
+   "1 - Installer la version 19": {
+    "size": "1.8 MB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r19.3gx",
+      "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
+     }
+    ]
+   },
+   "2 - Secours : revenir \u00e0 la 18.1": {
     "size": "1.7 MB",
     "script": [
      {
       "type": "downloadFile",
       "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r18.1.3gx",
-      "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
-     }
-    ]
-   },
-   "2 - Secours : revenir \u00e0 la 18": {
-    "size": "1.6 MB",
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r18.3gx",
       "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
      }
     ]
@@ -52,10 +52,10 @@
    "info": {
     "title": "Pokemon Ultra-Soleil",
     "author": "Soul Link Chromatique",
-    "description": "Lier deux Pok\u00e9mon \u00e0 la main quand un surnom a \u00e9t\u00e9 oubli\u00e9, et les infos ne clignotent plus pendant les \u00e9crans noirs.\n\nSauvegarde ton jeu, installe, puis relance-le. La 18.1 et la 18 marchent ensemble.",
-    "releasenotes": "Version 18.1\n\n- Surnom oubli\u00e9 ? SELECT, Corriger la partie, Lier \u00e0 la main\n- Plus de clignotement pendant les chargements et les \u00e9crans noirs\n- Au d\u00e9marrage, les infos attendent que le jeu tourne bien\n- Le reste est comme en version 18",
-    "version": "18.1",
-    "last_updated": "2026-12-28 at 12:03 (UTC)",
+    "description": "La grosse version : pacte obligatoire, 4 captures par \u00e9tape, dresseurs qui s'adaptent \u00e0 votre \u00e9quipe, vrais duels anim\u00e9s, 30 troph\u00e9es et nouveau d\u00e9part apr\u00e8s un wipe.\n\nSauvegarde ton jeu, installe, puis relance-le. Installez-la tous les deux.",
+    "releasenotes": "Version 19\n\n- Pacte : le 1er Pok\u00e9mon crois\u00e9, ou rien. Rat\u00e9 = zone ferm\u00e9e pour les deux\n- Pacte r\u00e9ussi : \u00e9quipe soign\u00e9e et shiny x2 pendant 15 minutes\n- 4 captures par \u00e9tape, puis les Balls sont bloqu\u00e9es\n- Difficult\u00e9 vivante : les dresseurs s'adaptent \u00e0 votre \u00e9quipe\n- Duels refaits : 7 d\u00e9cors, cam\u00e9ra, attaques anim\u00e9es\n- Apr\u00e8s un wipe : SELECT, Corriger, Repartir\n- Carnet : 30 troph\u00e9es\n- D\u00e9marrage plus doux, plus rien ne clignote pendant les \u00e9crans noirs",
+    "version": "19",
+    "last_updated": "2026-12-28 at 13:19 (UTC)",
     "category": [
      "utility"
     ],
@@ -66,22 +66,22 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 18.1": {
+   "1 - Installer la version 19": {
+    "size": "1.8 MB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r19.3gx",
+      "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
+     }
+    ]
+   },
+   "2 - Secours : revenir \u00e0 la 18.1": {
     "size": "1.7 MB",
     "script": [
      {
       "type": "downloadFile",
       "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r18.1.3gx",
-      "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
-     }
-    ]
-   },
-   "2 - Secours : revenir \u00e0 la 18": {
-    "size": "1.6 MB",
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r18.3gx",
       "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
      }
     ]
