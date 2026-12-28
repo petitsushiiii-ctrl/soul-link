@@ -1,21 +1,22 @@
 {
  "storeInfo": {
   "title": "Soul Link",
-  "author": "Soul Link",
-  "description": "Mises a jour du Soul Link",
+  "author": "Soul Link Chromatique",
+  "description": "Le Soul Link \u00e0 deux, \u00e0 jour. Choisis ton jeu, puis Installer.",
   "file": "soul-link.unistore",
   "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/soul-link.unistore",
   "version": 3,
-  "revision": 5
+  "revision": 6
  },
  "storeContent": [
   {
    "info": {
     "title": "Pokemon Ultra-Lune",
-    "author": "Soul Link",
-    "description": "Mise a jour du plugin Soul Link pour Pokemon Ultra-Lune.",
-    "version": "17.4",
-    "last_updated": "2026-12-28 at 10:05 (UTC)",
+    "author": "Soul Link Chromatique",
+    "description": "Nouveau menu avec SELECT, duel 1 contre 1 avec vos vraies \u00e9quipes, barres qui se poussent pendant les combats.\n\nInstalle, puis relance le jeu. Les deux consoles doivent avoir la m\u00eame version.",
+    "releasenotes": "Version 18\n\n- SELECT ouvre le nouveau menu\n- Duel 1 contre 1, ou entra\u00eenement contre la console\n- Personne ne meurt en duel\n- Barres au milieu des bords pendant les combats\n- R deux fois : cache ou montre les barres\n- Les r\u00e9glages sont gard\u00e9s\n- L + SELECT : l'ancien menu, en secours",
+    "version": "18",
+    "last_updated": "2026-12-28 at 10:47 (UTC)",
     "category": [
      "utility"
     ],
@@ -26,22 +27,22 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 17.4": {
-    "size": "1376 KiB",
+   "1 - Installer la version 18": {
+    "size": "1.6 MB",
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r17.4.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r18.3gx",
       "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
      }
     ]
    },
-   "2 - Revenir a la version 16": {
-    "size": "1343 KiB",
+   "2 - Secours : revenir \u00e0 la 17.4": {
+    "size": "1.4 MB",
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r16.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r17.4.3gx",
       "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
      }
     ]
@@ -50,10 +51,11 @@
   {
    "info": {
     "title": "Pokemon Ultra-Soleil",
-    "author": "Soul Link",
-    "description": "Mise a jour du plugin Soul Link pour Pokemon Ultra-Soleil.",
-    "version": "17.4",
-    "last_updated": "2026-12-28 at 10:05 (UTC)",
+    "author": "Soul Link Chromatique",
+    "description": "Nouveau menu avec SELECT, duel 1 contre 1 avec vos vraies \u00e9quipes, barres qui se poussent pendant les combats.\n\nInstalle, puis relance le jeu. Les deux consoles doivent avoir la m\u00eame version.",
+    "releasenotes": "Version 18\n\n- SELECT ouvre le nouveau menu\n- Duel 1 contre 1, ou entra\u00eenement contre la console\n- Personne ne meurt en duel\n- Barres au milieu des bords pendant les combats\n- R deux fois : cache ou montre les barres\n- Les r\u00e9glages sont gard\u00e9s\n- L + SELECT : l'ancien menu, en secours",
+    "version": "18",
+    "last_updated": "2026-12-28 at 10:47 (UTC)",
     "category": [
      "utility"
     ],
@@ -64,22 +66,22 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 17.4": {
-    "size": "1376 KiB",
+   "1 - Installer la version 18": {
+    "size": "1.6 MB",
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r17.4.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r18.3gx",
       "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
      }
     ]
    },
-   "2 - Revenir a la version 16": {
-    "size": "1343 KiB",
+   "2 - Secours : revenir \u00e0 la 17.4": {
+    "size": "1.4 MB",
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r16.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r17.4.3gx",
       "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
      }
     ]
