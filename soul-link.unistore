@@ -6,17 +6,17 @@
   "file": "soul-link.unistore",
   "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/soul-link.unistore",
   "version": 3,
-  "revision": 6
+  "revision": 7
  },
  "storeContent": [
   {
    "info": {
     "title": "Pokemon Ultra-Lune",
     "author": "Soul Link Chromatique",
-    "description": "Nouveau menu avec SELECT, duel 1 contre 1 avec vos vraies \u00e9quipes, barres qui se poussent pendant les combats.\n\nInstalle, puis relance le jeu. Les deux consoles doivent avoir la m\u00eame version.",
-    "releasenotes": "Version 18\n\n- SELECT ouvre le nouveau menu\n- Duel 1 contre 1, ou entra\u00eenement contre la console\n- Personne ne meurt en duel\n- Barres au milieu des bords pendant les combats\n- R deux fois : cache ou montre les barres\n- Les r\u00e9glages sont gard\u00e9s\n- L + SELECT : l'ancien menu, en secours",
-    "version": "18",
-    "last_updated": "2026-12-28 at 10:47 (UTC)",
+    "description": "Lier deux Pok\u00e9mon \u00e0 la main quand un surnom a \u00e9t\u00e9 oubli\u00e9, et les infos ne clignotent plus pendant les \u00e9crans noirs.\n\nSauvegarde ton jeu, installe, puis relance-le. La 18.1 et la 18 marchent ensemble.",
+    "releasenotes": "Version 18.1\n\n- Surnom oubli\u00e9 ? SELECT, Corriger la partie, Lier \u00e0 la main\n- Plus de clignotement pendant les chargements et les \u00e9crans noirs\n- Au d\u00e9marrage, les infos attendent que le jeu tourne bien\n- Le reste est comme en version 18",
+    "version": "18.1",
+    "last_updated": "2026-12-28 at 12:03 (UTC)",
     "category": [
      "utility"
     ],
@@ -27,22 +27,22 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 18": {
+   "1 - Installer la version 18.1": {
+    "size": "1.7 MB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r18.1.3gx",
+      "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
+     }
+    ]
+   },
+   "2 - Secours : revenir \u00e0 la 18": {
     "size": "1.6 MB",
     "script": [
      {
       "type": "downloadFile",
       "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r18.3gx",
-      "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
-     }
-    ]
-   },
-   "2 - Secours : revenir \u00e0 la 17.4": {
-    "size": "1.4 MB",
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r17.4.3gx",
       "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
      }
     ]
@@ -52,10 +52,10 @@
    "info": {
     "title": "Pokemon Ultra-Soleil",
     "author": "Soul Link Chromatique",
-    "description": "Nouveau menu avec SELECT, duel 1 contre 1 avec vos vraies \u00e9quipes, barres qui se poussent pendant les combats.\n\nInstalle, puis relance le jeu. Les deux consoles doivent avoir la m\u00eame version.",
-    "releasenotes": "Version 18\n\n- SELECT ouvre le nouveau menu\n- Duel 1 contre 1, ou entra\u00eenement contre la console\n- Personne ne meurt en duel\n- Barres au milieu des bords pendant les combats\n- R deux fois : cache ou montre les barres\n- Les r\u00e9glages sont gard\u00e9s\n- L + SELECT : l'ancien menu, en secours",
-    "version": "18",
-    "last_updated": "2026-12-28 at 10:47 (UTC)",
+    "description": "Lier deux Pok\u00e9mon \u00e0 la main quand un surnom a \u00e9t\u00e9 oubli\u00e9, et les infos ne clignotent plus pendant les \u00e9crans noirs.\n\nSauvegarde ton jeu, installe, puis relance-le. La 18.1 et la 18 marchent ensemble.",
+    "releasenotes": "Version 18.1\n\n- Surnom oubli\u00e9 ? SELECT, Corriger la partie, Lier \u00e0 la main\n- Plus de clignotement pendant les chargements et les \u00e9crans noirs\n- Au d\u00e9marrage, les infos attendent que le jeu tourne bien\n- Le reste est comme en version 18",
+    "version": "18.1",
+    "last_updated": "2026-12-28 at 12:03 (UTC)",
     "category": [
      "utility"
     ],
@@ -66,22 +66,22 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 18": {
+   "1 - Installer la version 18.1": {
+    "size": "1.7 MB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r18.1.3gx",
+      "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
+     }
+    ]
+   },
+   "2 - Secours : revenir \u00e0 la 18": {
     "size": "1.6 MB",
     "script": [
      {
       "type": "downloadFile",
       "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r18.3gx",
-      "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
-     }
-    ]
-   },
-   "2 - Secours : revenir \u00e0 la 17.4": {
-    "size": "1.4 MB",
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r17.4.3gx",
       "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
      }
     ]
