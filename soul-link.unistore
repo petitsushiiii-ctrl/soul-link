@@ -6,7 +6,7 @@
   "file": "soul-link.unistore",
   "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/soul-link.unistore",
   "version": 3,
-  "revision": 4
+  "revision": 5
  },
  "storeContent": [
   {
@@ -14,8 +14,8 @@
     "title": "Pokemon Ultra-Lune",
     "author": "Soul Link",
     "description": "Mise a jour du plugin Soul Link pour Pokemon Ultra-Lune.",
-    "version": "17",
-    "last_updated": "2026-12-28 at 09:52 (UTC)",
+    "version": "17.4",
+    "last_updated": "2026-12-28 at 10:05 (UTC)",
     "category": [
      "utility"
     ],
@@ -26,12 +26,12 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 17": {
+   "1 - Installer la version 17.4": {
     "size": "1376 KiB",
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r17.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r17.4.3gx",
       "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
      }
     ]
@@ -52,8 +52,8 @@
     "title": "Pokemon Ultra-Soleil",
     "author": "Soul Link",
     "description": "Mise a jour du plugin Soul Link pour Pokemon Ultra-Soleil.",
-    "version": "17",
-    "last_updated": "2026-12-28 at 09:52 (UTC)",
+    "version": "17.4",
+    "last_updated": "2026-12-28 at 10:05 (UTC)",
     "category": [
      "utility"
     ],
@@ -64,12 +64,12 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 17": {
+   "1 - Installer la version 17.4": {
     "size": "1376 KiB",
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r17.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r17.4.3gx",
       "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
      }
     ]
