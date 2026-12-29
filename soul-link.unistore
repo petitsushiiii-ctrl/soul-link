@@ -6,17 +6,17 @@
   "file": "soul-link.unistore",
   "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/soul-link.unistore",
   "version": 3,
-  "revision": 9
+  "revision": 10
  },
  "storeContent": [
   {
    "info": {
     "title": "Pokemon Ultra-Lune",
     "author": "Soul Link Chromatique",
-    "description": "Corrige le plantage dans les hautes herbes de la version 19, et rend les menus et les duels bien plus fluides.\n\nSauvegarde ton jeu, installe, puis relance-le. \u00c0 installer tous les deux.",
-    "releasenotes": "Version 19.3\n\n- Corrig\u00e9 : le jeu plantait en rencontrant un Pok\u00e9mon sauvage\n- Menus et duels plus fluides, surtout sur l'ancienne 3DS\n- S\u00e9rie : 5 dresseurs battus sans perte = \u00e9quipe soign\u00e9e et shiny x2\n- Synchro : gagnez en m\u00eame temps, vos deux \u00e9quipes sont soign\u00e9es\n- Seul debout : l'autre est pr\u00e9venu quand il ne te reste qu'un Pok\u00e9mon\n- 2 troph\u00e9es de plus\n- Avec tout le reste de la 19 : pacte obligatoire, 4 captures par \u00e9tape, difficult\u00e9 vivante, duels anim\u00e9s, nouveau d\u00e9part apr\u00e8s un wipe",
-    "version": "19.3",
-    "last_updated": "2026-12-29 at 08:29 (UTC)",
+    "description": "La grande version : duels en 3D comme dans le jeu, shiny li\u00e9s, Pok\u00e9mon f\u00e9tiche, difficult\u00e9 qui s'adapte \u00e0 vous, troph\u00e9es r\u00e9par\u00e9s.\n\nSauvegarde ton jeu, installe, puis relance-le. \u00c0 installer tous les deux, sinon vous ne vous verrez plus bien.",
+    "releasenotes": "Version 20\n\n- Duels refaits : vrais mod\u00e8les 3D, d\u00e9cors du jeu, menu ATTAQUE / POK\u00c9MON / FUITE\n- 4 captures par \u00e9tape, starter et morts compris\n- Shiny 1 chance sur 100 (1 sur 75 quand vous jouez bien ensemble)\n- Un shiny ne combat pas tant qu'il n'est pas li\u00e9 \u00e0 un shiny de l'autre\n- Sacrifier une paire de shiny ram\u00e8ne une paire morte\n- Pok\u00e9mon f\u00e9tiche : un seul par aventure, capturable partout\n- Niveau maximum un peu au-dessus du chef : 15 pour la premi\u00e8re \u00e9tape\n- Difficult\u00e9 qui s'adapte : plus dure si vous gagnez trop, plus douce si vous gal\u00e9rez\n- Plus aucun soin offert\n- Troph\u00e9es r\u00e9par\u00e9s, rattrap\u00e9s, avec leur progression\n- Les barres de PV n'annoncent plus les d\u00e9g\u00e2ts\n- Menu Soleil ou Lune selon ton jeu\n- Essai de r\u00e9paration : musique qui dispara\u00eet, \u00e9crans noirs",
+    "version": "20",
+    "last_updated": "2026-12-29 at 10:43 (UTC)",
     "category": [
      "utility"
     ],
@@ -27,12 +27,12 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 19.3": {
-    "size": "1.8 MB",
+   "1 - Installer la version 20": {
+    "size": "1.9 MB",
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r19.3.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r20.3gx",
       "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
      }
     ]
@@ -52,10 +52,10 @@
    "info": {
     "title": "Pokemon Ultra-Soleil",
     "author": "Soul Link Chromatique",
-    "description": "Corrige le plantage dans les hautes herbes de la version 19, et rend les menus et les duels bien plus fluides.\n\nSauvegarde ton jeu, installe, puis relance-le. \u00c0 installer tous les deux.",
-    "releasenotes": "Version 19.3\n\n- Corrig\u00e9 : le jeu plantait en rencontrant un Pok\u00e9mon sauvage\n- Menus et duels plus fluides, surtout sur l'ancienne 3DS\n- S\u00e9rie : 5 dresseurs battus sans perte = \u00e9quipe soign\u00e9e et shiny x2\n- Synchro : gagnez en m\u00eame temps, vos deux \u00e9quipes sont soign\u00e9es\n- Seul debout : l'autre est pr\u00e9venu quand il ne te reste qu'un Pok\u00e9mon\n- 2 troph\u00e9es de plus\n- Avec tout le reste de la 19 : pacte obligatoire, 4 captures par \u00e9tape, difficult\u00e9 vivante, duels anim\u00e9s, nouveau d\u00e9part apr\u00e8s un wipe",
-    "version": "19.3",
-    "last_updated": "2026-12-29 at 08:29 (UTC)",
+    "description": "La grande version : duels en 3D comme dans le jeu, shiny li\u00e9s, Pok\u00e9mon f\u00e9tiche, difficult\u00e9 qui s'adapte \u00e0 vous, troph\u00e9es r\u00e9par\u00e9s.\n\nSauvegarde ton jeu, installe, puis relance-le. \u00c0 installer tous les deux, sinon vous ne vous verrez plus bien.",
+    "releasenotes": "Version 20\n\n- Duels refaits : vrais mod\u00e8les 3D, d\u00e9cors du jeu, menu ATTAQUE / POK\u00c9MON / FUITE\n- 4 captures par \u00e9tape, starter et morts compris\n- Shiny 1 chance sur 100 (1 sur 75 quand vous jouez bien ensemble)\n- Un shiny ne combat pas tant qu'il n'est pas li\u00e9 \u00e0 un shiny de l'autre\n- Sacrifier une paire de shiny ram\u00e8ne une paire morte\n- Pok\u00e9mon f\u00e9tiche : un seul par aventure, capturable partout\n- Niveau maximum un peu au-dessus du chef : 15 pour la premi\u00e8re \u00e9tape\n- Difficult\u00e9 qui s'adapte : plus dure si vous gagnez trop, plus douce si vous gal\u00e9rez\n- Plus aucun soin offert\n- Troph\u00e9es r\u00e9par\u00e9s, rattrap\u00e9s, avec leur progression\n- Les barres de PV n'annoncent plus les d\u00e9g\u00e2ts\n- Menu Soleil ou Lune selon ton jeu\n- Essai de r\u00e9paration : musique qui dispara\u00eet, \u00e9crans noirs",
+    "version": "20",
+    "last_updated": "2026-12-29 at 10:43 (UTC)",
     "category": [
      "utility"
     ],
@@ -66,12 +66,12 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 19.3": {
-    "size": "1.8 MB",
+   "1 - Installer la version 20": {
+    "size": "1.9 MB",
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r19.3.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r20.3gx",
       "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
      }
     ]
