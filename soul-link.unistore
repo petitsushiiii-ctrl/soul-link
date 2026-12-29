@@ -6,17 +6,17 @@
   "file": "soul-link.unistore",
   "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/soul-link.unistore",
   "version": 3,
-  "revision": 13
+  "revision": 14
  },
  "storeContent": [
   {
    "info": {
     "title": "Pokemon Ultra-Lune",
     "author": "Soul Link Chromatique",
-    "description": "Vrai combat dans le jeu, liens automatiques, taux de capture en direct, et beaucoup moins d'annonces.\n\nSauvegarde ton jeu, installe, puis relance-le. \u00c0 installer tous les deux.",
-    "releasenotes": "Version 21\n\n- Vrai combat l'un contre l'autre dans le jeu, c\u00f4te \u00e0 c\u00f4te : SELECT, Duel, Vrai combat\n- Taux de capture en direct pour chaque sauvage : Pok\u00e9, Super et Hyper Ball\n- La vie de ton pote : ses coups, ses soins et ses K.O. s'affichent\n- Les captures se lient toutes seules. Pour changer : SELECT, Corriger, Bin\u00f4mes\n- M\u00eame surnom des deux c\u00f4t\u00e9s : lien d\u00e9finitif\n- Barres dans l'ordre de ton \u00e9quipe\n- Captures : 4 au d\u00e9but, puis 2 par \u00e9preuve, 3 si vous gal\u00e9rez\n- Difficult\u00e9 entre -10 et +10 %, plus bas seulement en secours\n- Shiny \u00e0 1 sur 50 apr\u00e8s 12 sauvages ou 5 dresseurs battus de suite\n- Bien moins d'annonces : seulement les utiles\n- Plus d'\u00e9criture sur la carte SD en plein combat",
-    "version": "21",
-    "last_updated": "2026-12-29 at 17:47 (UTC)",
+    "description": "Le salon remarche, en Internet et en local. Vrai combat dans le jeu, liens automatiques, taux de capture en direct, et beaucoup moins d'annonces.\n\nSauvegarde ton jeu, installe, puis relance-le. \u00c0 installer tous les deux.",
+    "releasenotes": "Version 21.1\n\n- R\u00e9par\u00e9 : le salon ne s'ouvrait plus (\u00ab M\u00e9moire insuffisante \u00bb, \u00ab Fil refus\u00e9 \u00bb), en Internet comme en local\n\nVersion 21\n\n- Vrai combat l'un contre l'autre dans le jeu, c\u00f4te \u00e0 c\u00f4te : SELECT, Duel, Vrai combat\n- Taux de capture en direct pour chaque sauvage : Pok\u00e9, Super et Hyper Ball\n- La vie de ton pote : ses coups, ses soins et ses K.O. s'affichent\n- Les captures se lient toutes seules. Pour changer : SELECT, Corriger, Bin\u00f4mes\n- M\u00eame surnom des deux c\u00f4t\u00e9s : lien d\u00e9finitif\n- Barres dans l'ordre de ton \u00e9quipe\n- Captures : 4 au d\u00e9but, puis 2 par \u00e9preuve, 3 si vous gal\u00e9rez\n- Difficult\u00e9 entre -10 et +10 %, plus bas seulement en secours\n- Shiny \u00e0 1 sur 50 apr\u00e8s 12 sauvages ou 5 dresseurs battus de suite\n- Bien moins d'annonces : seulement les utiles\n- Plus d'\u00e9criture sur la carte SD en plein combat",
+    "version": "21.1",
+    "last_updated": "2026-12-29 at 18:16 (UTC)",
     "category": [
      "utility"
     ],
@@ -27,12 +27,12 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 21": {
+   "1 - Installer la version 21.1": {
     "size": "1.9 MB",
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r21.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r21.1.3gx",
       "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
      }
     ]
@@ -52,10 +52,10 @@
    "info": {
     "title": "Pokemon Ultra-Soleil",
     "author": "Soul Link Chromatique",
-    "description": "Vrai combat dans le jeu, liens automatiques, taux de capture en direct, et beaucoup moins d'annonces.\n\nSauvegarde ton jeu, installe, puis relance-le. \u00c0 installer tous les deux.",
-    "releasenotes": "Version 21\n\n- Vrai combat l'un contre l'autre dans le jeu, c\u00f4te \u00e0 c\u00f4te : SELECT, Duel, Vrai combat\n- Taux de capture en direct pour chaque sauvage : Pok\u00e9, Super et Hyper Ball\n- La vie de ton pote : ses coups, ses soins et ses K.O. s'affichent\n- Les captures se lient toutes seules. Pour changer : SELECT, Corriger, Bin\u00f4mes\n- M\u00eame surnom des deux c\u00f4t\u00e9s : lien d\u00e9finitif\n- Barres dans l'ordre de ton \u00e9quipe\n- Captures : 4 au d\u00e9but, puis 2 par \u00e9preuve, 3 si vous gal\u00e9rez\n- Difficult\u00e9 entre -10 et +10 %, plus bas seulement en secours\n- Shiny \u00e0 1 sur 50 apr\u00e8s 12 sauvages ou 5 dresseurs battus de suite\n- Bien moins d'annonces : seulement les utiles\n- Plus d'\u00e9criture sur la carte SD en plein combat",
-    "version": "21",
-    "last_updated": "2026-12-29 at 17:47 (UTC)",
+    "description": "Le salon remarche, en Internet et en local. Vrai combat dans le jeu, liens automatiques, taux de capture en direct, et beaucoup moins d'annonces.\n\nSauvegarde ton jeu, installe, puis relance-le. \u00c0 installer tous les deux.",
+    "releasenotes": "Version 21.1\n\n- R\u00e9par\u00e9 : le salon ne s'ouvrait plus (\u00ab M\u00e9moire insuffisante \u00bb, \u00ab Fil refus\u00e9 \u00bb), en Internet comme en local\n\nVersion 21\n\n- Vrai combat l'un contre l'autre dans le jeu, c\u00f4te \u00e0 c\u00f4te : SELECT, Duel, Vrai combat\n- Taux de capture en direct pour chaque sauvage : Pok\u00e9, Super et Hyper Ball\n- La vie de ton pote : ses coups, ses soins et ses K.O. s'affichent\n- Les captures se lient toutes seules. Pour changer : SELECT, Corriger, Bin\u00f4mes\n- M\u00eame surnom des deux c\u00f4t\u00e9s : lien d\u00e9finitif\n- Barres dans l'ordre de ton \u00e9quipe\n- Captures : 4 au d\u00e9but, puis 2 par \u00e9preuve, 3 si vous gal\u00e9rez\n- Difficult\u00e9 entre -10 et +10 %, plus bas seulement en secours\n- Shiny \u00e0 1 sur 50 apr\u00e8s 12 sauvages ou 5 dresseurs battus de suite\n- Bien moins d'annonces : seulement les utiles\n- Plus d'\u00e9criture sur la carte SD en plein combat",
+    "version": "21.1",
+    "last_updated": "2026-12-29 at 18:16 (UTC)",
     "category": [
      "utility"
     ],
@@ -66,12 +66,12 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 21": {
+   "1 - Installer la version 21.1": {
     "size": "1.9 MB",
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r21.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r21.1.3gx",
       "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
      }
     ]
