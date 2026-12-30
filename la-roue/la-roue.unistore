@@ -1,0 +1,83 @@
+{
+ "storeInfo": {
+  "title": "La Roue",
+  "author": "La Roue",
+  "description": "La Roue, pour Rubis Om\u00e9ga.",
+  "file": "la-roue.unistore",
+  "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/la-roue.unistore",
+  "version": 3,
+  "revision": 1
+ },
+ "storeContent": [
+  {
+   "info": {
+    "title": "La Roue - Rubis Omega",
+    "author": "La Roue",
+    "description": "Une roue de f\u00eate foraine d\u00e9cide de tout. De 1 \u00e0 4 joueurs.\n\nATTENTION : si tu perds ton dernier c\u0153ur, le mod efface pour de vrai ta sauvegarde de Rubis Om\u00e9ga. Commence une partie neuve.",
+    "releasenotes": "Version 1.1\n\n- Les dresseurs sont au hasard, et au moins aussi durs qu'avant. Lance le jeu une fois, \u00e9teins-le, relance-le\n- Les trois premiers Pok\u00e9mon sont au hasard (nouvelle partie)\n- La petite roue ne descend plus sans arr\u00eat\n- Plantage au premier son corrig\u00e9",
+    "version": "1.1",
+    "last_updated": "2026-12-30 at 22:40 (UTC)",
+    "category": [
+     "utility"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "license": "",
+    "stars": 0,
+    "title_ids": []
+   },
+   "1 - Installer": {
+    "size": "3.0 MB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.1.3gx",
+      "output": "/luma/plugins/000400000011C400/LaRoue.3gx"
+     },
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/forain.bin",
+      "output": "/luma/plugins/000400000011C400/forain.bin"
+     },
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/sons.bin",
+      "output": "/luma/plugins/000400000011C400/sons.bin"
+     }
+    ]
+   },
+   "2 - Mettre \u00e0 jour le mod seulement": {
+    "size": "2.0 MB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.1.3gx",
+      "output": "/luma/plugins/000400000011C400/LaRoue.3gx"
+     }
+    ]
+   },
+   "3 - Enlever le mod": {
+    "size": "0",
+    "script": [
+     {
+      "type": "deleteFile",
+      "file": "/luma/plugins/000400000011C400/LaRoue.3gx"
+     },
+     {
+      "type": "deleteFile",
+      "file": "/luma/plugins/000400000011C400/dresseurs.bin"
+     },
+     {
+      "type": "deleteFile",
+      "file": "/luma/titles/000400000011C400/romfs/a/0/3/6"
+     },
+     {
+      "type": "deleteFile",
+      "file": "/luma/titles/000400000011C400/romfs/a/0/3/8"
+     }
+    ]
+   }
+  }
+ ]
+}
