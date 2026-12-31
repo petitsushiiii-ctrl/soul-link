@@ -6,7 +6,7 @@
   "file": "la-roue.unistore",
   "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/la-roue.unistore",
   "version": 3,
-  "revision": 4
+  "revision": 5
  },
  "storeContent": [
   {
@@ -14,9 +14,9 @@
     "title": "La Roue - Rubis Omega",
     "author": "La Roue",
     "description": "Une roue de f\u00eate foraine d\u00e9cide de tout. De 1 \u00e0 4 joueurs.\n\nATTENTION : si tu perds ton dernier c\u0153ur, le mod efface pour de vrai la sauvegarde de cette partie.",
-    "releasenotes": "Version 1.5\n\n- La roue te juge : plus c'est facile pour toi, plus elle est cruelle. Tu souffres ? Elle se calme\n- Une roue \u00e0 chaque nouvelle route, une petite roue dans la grande, et la roue qui tourne en plein combat\n- 318 id\u00e9es de d\u00e9fis et de sorts, avec chrono, chasse et pactes impos\u00e9s\n- LE DUEL, \u00e0 deux : gagne des pi\u00e8ces, ach\u00e8te des malus pour l'autre\n- Le Forain s'\u00e9nerve quand personne ne meurt\n- Roue d'or, roue noire, v\u00e9t\u00e9rans, testaments, s\u00e9ries de victoires\n- Entr\u00e9es et sorties en douceur, menus refaits, \u00e9quipes de tous les joueurs\n- Ta partie de la 1.4 continue. Une copie de l'ancienne reste sur la carte SD\n- Connexion : le salon pouvait s'ouvrir sans lancer la radio, c'est corrig\u00e9\n- Plus de vingt bugs corrig\u00e9s dans les r\u00e8gles, les pactes et les parties\n- \u00c0 plusieurs, tout le monde doit avoir la 1.5\n- Pas encore essay\u00e9 sur une vraie console",
-    "version": "1.5",
-    "last_updated": "2026-12-31 at 14:09 (UTC)",
+    "releasenotes": "Version 1.55\n\n- Le jeu ne peut plus couper le r\u00e9seau : double protection, et un gardien qui surveille chaque seconde\n- Une coupure est vue en quelques secondes et la connexion repart toute seule, aussi en m\u00eame box\n- Bouton LIAISON : passe d'Internet \u00e0 m\u00eame box ou c\u00f4te \u00e0 c\u00f4te en pleine partie, les autres suivent\n- Si personne ne suit, retour tout seul \u00e0 la liaison d'avant\n- Fini les deux joueurs qui s'appellent Toi\n- Ta partie de la 1.5 continue, rien ne s'efface\n- \u00c0 plusieurs, mettez tous la 1.55\n- Pas encore essay\u00e9 sur une vraie console",
+    "version": "1.55",
+    "last_updated": "2026-12-31 at 14:50 (UTC)",
     "category": [
      "utility"
     ],
@@ -32,7 +32,7 @@
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.5.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.55.3gx",
       "output": "/luma/plugins/000400000011C400/LaRoue.3gx"
      },
      {
@@ -52,7 +52,7 @@
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.5.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.55.3gx",
       "output": "/luma/plugins/000400000011C400/LaRoue.3gx"
      }
     ]
