@@ -6,7 +6,7 @@
   "file": "soul-link.unistore",
   "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/soul-link.unistore",
   "version": 3,
-  "revision": 20
+  "revision": 21
  },
  "storeContent": [
   {
@@ -14,9 +14,9 @@
     "title": "Pokemon Ultra-Lune",
     "author": "Soul Link Chromatique",
     "description": "Du piquant \u00e0 deux : Pok\u00e9mon Alpha, missions surprises, raids contre des l\u00e9gendaires, bo\u00eete surprise. Et apr\u00e8s un wipe, l'\u00e9quipe se rel\u00e8ve toute seule.\n\nSauvegarde ton jeu, installe, puis relance-le. \u00c0 installer tous les deux.",
-    "releasenotes": "Version 22.3\n\n- R\u00e9par\u00e9 : la limite de niveau ne marchait plus quand le jeu d\u00e9marrait en mode prudent\n- Un Pok\u00e9mon au-dessus de la limite revient tout seul au niveau limite, hors combat. Sauvegarde apr\u00e8s\n- Un sac mal lu ne coupe plus la limite\n- Chance de shiny relue dans le jeu et affich\u00e9e pendant la chasse : SELECT, Corriger, Effacer un wipe\n\nVersion 22.2\n\n- Les d\u00e9g\u00e2ts de chaque attaque s'affichent, dans tous les combats : simple, double, m\u00eal\u00e9e\n- Tiens L pour tout acc\u00e9l\u00e9rer : combats, menus, promenade, cin\u00e9matiques. Sur New 3DS : ZL aussi\n- La musique revient presque tout de suite si elle se coupe apr\u00e8s le menu\n\nVersion 22.1\n\n- Pendant la chasse aux shiny, plus aucune capture : on s'entra\u00eene, et on met les shiny K.O.\n- Boutique : effacer un wipe pour 10 \u00e9clats, sans faire la chasse\n- Chaque nouveau troph\u00e9e donne 1 \u00e9clat\n- R\u00e9par\u00e9 : un son qui pouvait rester bloqu\u00e9\n- Le mode prend moins de m\u00e9moire\n\nVersion 22\n\n- Pok\u00e9mon Alpha : un sauvage sur quatorze est bien plus fort. Bats-le ou capture-le : 1 \u00e9clat\n- Missions surprises : de temps en temps, un d\u00e9fi \u00e0 faire \u00e0 deux en quelques minutes. R\u00e9ussi : 2 \u00e9clats chacun\n- Raid : un l\u00e9gendaire arrive chez vous deux. Un essai chacun, vos d\u00e9g\u00e2ts s'additionnent, personne ne meurt. Gagn\u00e9 : 5 \u00e9clats\n- Les \u00e9clats se d\u00e9pensent dans SELECT, \u00c9clats : parfum \u00e0 shiny, soin d'\u00e9quipe, une capture de plus pour vous deux\n- Bo\u00eete surprise : un cadeau pour ton pote. M\u00eame toi, tu ne sais pas ce qu'il y a dedans\n\nVersion 21.5\n\n- Apr\u00e8s un wipe, l'\u00e9quipe se rel\u00e8ve toute seule, avec ses li\u00e9s en face. Les morts des bo\u00eetes restent morts\n- \u00c0 trois wipes, la chasse aux shiny s'ouvre toute seule\n- Un shiny compte s'il est mis K.O. : un chacun, ou trois tout seul, ou deux fois le m\u00eame\n- Un wipe effac\u00e9 : la chasse s'arr\u00eate et l'histoire reprend\n- Chaque chasse est plus dure que la pr\u00e9c\u00e9dente. La premi\u00e8re : shiny \u00e0 1 sur 30\n- Une page qui explique tout : SELECT, Corriger, Effacer un wipe\n\nVersion 21.3\n\n- Pendant la chasse, l'histoire est ferm\u00e9e : dresseurs et boss imbattables\n- Un shiny attrap\u00e9 dans une zone jamais visit\u00e9e ne compte pas\n- D\u00e8s le premier wipe rachet\u00e9 : reprendre l'histoire, ou continuer pour tout effacer\n- La chance monte si vous cherchez longtemps : 1 sur 50, puis 25, puis 16\n\nVersion 21.2\n\n- Racheter les wipes : SELECT, Corriger. Un shiny attrap\u00e9, par l'un ou l'autre, efface un wipe. Un shiny chacun efface tout\n- \u00c0 trois wipes, la chasse rel\u00e8ve ceux qui sont tomb\u00e9s depuis la derni\u00e8re \u00e9preuve\n- Pendant la chasse : shiny \u00e0 1 sur 50\n- En combat, l'interface ne clignote plus \u00e0 chaque attaque\n\nVersion 21.1\n\n- R\u00e9par\u00e9 : le salon ne s'ouvrait plus (\u00ab M\u00e9moire insuffisante \u00bb, \u00ab Fil refus\u00e9 \u00bb), en Internet comme en local\n\nVersion 21\n\n- Vrai combat l'un contre l'autre dans le jeu, c\u00f4te \u00e0 c\u00f4te : SELECT, Duel, Vrai combat\n- Taux de capture en direct pour chaque sauvage : Pok\u00e9, Super et Hyper Ball\n- La vie de ton pote : ses coups, ses soins et ses K.O. s'affichent\n- Les captures se lient toutes seules. Pour changer : SELECT, Corriger, Bin\u00f4mes\n- M\u00eame surnom des deux c\u00f4t\u00e9s : lien d\u00e9finitif\n- Barres dans l'ordre de ton \u00e9quipe\n- Captures : 4 au d\u00e9but, puis 2 par \u00e9preuve, 3 si vous gal\u00e9rez\n- Difficult\u00e9 entre -10 et +10 %, plus bas seulement en secours\n- Shiny \u00e0 1 sur 50 apr\u00e8s 12 sauvages ou 5 dresseurs battus de suite\n- Bien moins d'annonces : seulement les utiles\n- Plus d'\u00e9criture sur la carte SD en plein combat",
-    "version": "22.3",
-    "last_updated": "2026-12-31 at 11:29 (UTC)",
+    "releasenotes": "Version 22.4\n\n- Musique du jeu trop faible ou coup\u00e9e : le jeu redonne tout seul le bon volume. Si \u00e7a arrive, ouvre et ferme le menu SELECT\n- Le mod se fait un peu plus de place en m\u00e9moire\n- Quelques retouches \u00e0 l'int\u00e9rieur\n- \u00c0 installer tous les deux, comme d'habitude\n\nVersion 22.3\n\n- R\u00e9par\u00e9 : la limite de niveau ne marchait plus quand le jeu d\u00e9marrait en mode prudent\n- Un Pok\u00e9mon au-dessus de la limite revient tout seul au niveau limite, hors combat. Sauvegarde apr\u00e8s\n- Un sac mal lu ne coupe plus la limite\n- Chance de shiny relue dans le jeu et affich\u00e9e pendant la chasse : SELECT, Corriger, Effacer un wipe\n\nVersion 22.2\n\n- Les d\u00e9g\u00e2ts de chaque attaque s'affichent, dans tous les combats : simple, double, m\u00eal\u00e9e\n- Tiens L pour tout acc\u00e9l\u00e9rer : combats, menus, promenade, cin\u00e9matiques. Sur New 3DS : ZL aussi\n- La musique revient presque tout de suite si elle se coupe apr\u00e8s le menu\n\nVersion 22.1\n\n- Pendant la chasse aux shiny, plus aucune capture : on s'entra\u00eene, et on met les shiny K.O.\n- Boutique : effacer un wipe pour 10 \u00e9clats, sans faire la chasse\n- Chaque nouveau troph\u00e9e donne 1 \u00e9clat\n- R\u00e9par\u00e9 : un son qui pouvait rester bloqu\u00e9\n- Le mode prend moins de m\u00e9moire\n\nVersion 22\n\n- Pok\u00e9mon Alpha : un sauvage sur quatorze est bien plus fort. Bats-le ou capture-le : 1 \u00e9clat\n- Missions surprises : de temps en temps, un d\u00e9fi \u00e0 faire \u00e0 deux en quelques minutes. R\u00e9ussi : 2 \u00e9clats chacun\n- Raid : un l\u00e9gendaire arrive chez vous deux. Un essai chacun, vos d\u00e9g\u00e2ts s'additionnent, personne ne meurt. Gagn\u00e9 : 5 \u00e9clats\n- Les \u00e9clats se d\u00e9pensent dans SELECT, \u00c9clats : parfum \u00e0 shiny, soin d'\u00e9quipe, une capture de plus pour vous deux\n- Bo\u00eete surprise : un cadeau pour ton pote. M\u00eame toi, tu ne sais pas ce qu'il y a dedans\n\nVersion 21.5\n\n- Apr\u00e8s un wipe, l'\u00e9quipe se rel\u00e8ve toute seule, avec ses li\u00e9s en face. Les morts des bo\u00eetes restent morts\n- \u00c0 trois wipes, la chasse aux shiny s'ouvre toute seule\n- Un shiny compte s'il est mis K.O. : un chacun, ou trois tout seul, ou deux fois le m\u00eame\n- Un wipe effac\u00e9 : la chasse s'arr\u00eate et l'histoire reprend\n- Chaque chasse est plus dure que la pr\u00e9c\u00e9dente. La premi\u00e8re : shiny \u00e0 1 sur 30\n- Une page qui explique tout : SELECT, Corriger, Effacer un wipe\n\nVersion 21.3\n\n- Pendant la chasse, l'histoire est ferm\u00e9e : dresseurs et boss imbattables\n- Un shiny attrap\u00e9 dans une zone jamais visit\u00e9e ne compte pas\n- D\u00e8s le premier wipe rachet\u00e9 : reprendre l'histoire, ou continuer pour tout effacer\n- La chance monte si vous cherchez longtemps : 1 sur 50, puis 25, puis 16\n\nVersion 21.2\n\n- Racheter les wipes : SELECT, Corriger. Un shiny attrap\u00e9, par l'un ou l'autre, efface un wipe. Un shiny chacun efface tout\n- \u00c0 trois wipes, la chasse rel\u00e8ve ceux qui sont tomb\u00e9s depuis la derni\u00e8re \u00e9preuve\n- Pendant la chasse : shiny \u00e0 1 sur 50\n- En combat, l'interface ne clignote plus \u00e0 chaque attaque\n\nVersion 21.1\n\n- R\u00e9par\u00e9 : le salon ne s'ouvrait plus (\u00ab M\u00e9moire insuffisante \u00bb, \u00ab Fil refus\u00e9 \u00bb), en Internet comme en local\n\nVersion 21\n\n- Vrai combat l'un contre l'autre dans le jeu, c\u00f4te \u00e0 c\u00f4te : SELECT, Duel, Vrai combat\n- Taux de capture en direct pour chaque sauvage : Pok\u00e9, Super et Hyper Ball\n- La vie de ton pote : ses coups, ses soins et ses K.O. s'affichent\n- Les captures se lient toutes seules. Pour changer : SELECT, Corriger, Bin\u00f4mes\n- M\u00eame surnom des deux c\u00f4t\u00e9s : lien d\u00e9finitif\n- Barres dans l'ordre de ton \u00e9quipe\n- Captures : 4 au d\u00e9but, puis 2 par \u00e9preuve, 3 si vous gal\u00e9rez\n- Difficult\u00e9 entre -10 et +10 %, plus bas seulement en secours\n- Shiny \u00e0 1 sur 50 apr\u00e8s 12 sauvages ou 5 dresseurs battus de suite\n- Bien moins d'annonces : seulement les utiles\n- Plus d'\u00e9criture sur la carte SD en plein combat",
+    "version": "22.4",
+    "last_updated": "2026-12-31 at 12:53 (UTC)",
     "category": [
      "utility"
     ],
@@ -27,22 +27,22 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 22.3": {
+   "1 - Installer la version 22.4": {
+    "size": "2.0 MB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r22.4.3gx",
+      "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
+     }
+    ]
+   },
+   "2 - Secours : revenir \u00e0 la 22.3": {
     "size": "2.0 MB",
     "script": [
      {
       "type": "downloadFile",
       "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r22.3.3gx",
-      "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
-     }
-    ]
-   },
-   "2 - Secours : revenir \u00e0 la 22.2": {
-    "size": "2.0 MB",
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r22.2.3gx",
       "output": "/luma/plugins/00040000001B5100/SoulLink.3gx"
      }
     ]
@@ -53,9 +53,9 @@
     "title": "Pokemon Ultra-Soleil",
     "author": "Soul Link Chromatique",
     "description": "Du piquant \u00e0 deux : Pok\u00e9mon Alpha, missions surprises, raids contre des l\u00e9gendaires, bo\u00eete surprise. Et apr\u00e8s un wipe, l'\u00e9quipe se rel\u00e8ve toute seule.\n\nSauvegarde ton jeu, installe, puis relance-le. \u00c0 installer tous les deux.",
-    "releasenotes": "Version 22.3\n\n- R\u00e9par\u00e9 : la limite de niveau ne marchait plus quand le jeu d\u00e9marrait en mode prudent\n- Un Pok\u00e9mon au-dessus de la limite revient tout seul au niveau limite, hors combat. Sauvegarde apr\u00e8s\n- Un sac mal lu ne coupe plus la limite\n- Chance de shiny relue dans le jeu et affich\u00e9e pendant la chasse : SELECT, Corriger, Effacer un wipe\n\nVersion 22.2\n\n- Les d\u00e9g\u00e2ts de chaque attaque s'affichent, dans tous les combats : simple, double, m\u00eal\u00e9e\n- Tiens L pour tout acc\u00e9l\u00e9rer : combats, menus, promenade, cin\u00e9matiques. Sur New 3DS : ZL aussi\n- La musique revient presque tout de suite si elle se coupe apr\u00e8s le menu\n\nVersion 22.1\n\n- Pendant la chasse aux shiny, plus aucune capture : on s'entra\u00eene, et on met les shiny K.O.\n- Boutique : effacer un wipe pour 10 \u00e9clats, sans faire la chasse\n- Chaque nouveau troph\u00e9e donne 1 \u00e9clat\n- R\u00e9par\u00e9 : un son qui pouvait rester bloqu\u00e9\n- Le mode prend moins de m\u00e9moire\n\nVersion 22\n\n- Pok\u00e9mon Alpha : un sauvage sur quatorze est bien plus fort. Bats-le ou capture-le : 1 \u00e9clat\n- Missions surprises : de temps en temps, un d\u00e9fi \u00e0 faire \u00e0 deux en quelques minutes. R\u00e9ussi : 2 \u00e9clats chacun\n- Raid : un l\u00e9gendaire arrive chez vous deux. Un essai chacun, vos d\u00e9g\u00e2ts s'additionnent, personne ne meurt. Gagn\u00e9 : 5 \u00e9clats\n- Les \u00e9clats se d\u00e9pensent dans SELECT, \u00c9clats : parfum \u00e0 shiny, soin d'\u00e9quipe, une capture de plus pour vous deux\n- Bo\u00eete surprise : un cadeau pour ton pote. M\u00eame toi, tu ne sais pas ce qu'il y a dedans\n\nVersion 21.5\n\n- Apr\u00e8s un wipe, l'\u00e9quipe se rel\u00e8ve toute seule, avec ses li\u00e9s en face. Les morts des bo\u00eetes restent morts\n- \u00c0 trois wipes, la chasse aux shiny s'ouvre toute seule\n- Un shiny compte s'il est mis K.O. : un chacun, ou trois tout seul, ou deux fois le m\u00eame\n- Un wipe effac\u00e9 : la chasse s'arr\u00eate et l'histoire reprend\n- Chaque chasse est plus dure que la pr\u00e9c\u00e9dente. La premi\u00e8re : shiny \u00e0 1 sur 30\n- Une page qui explique tout : SELECT, Corriger, Effacer un wipe\n\nVersion 21.3\n\n- Pendant la chasse, l'histoire est ferm\u00e9e : dresseurs et boss imbattables\n- Un shiny attrap\u00e9 dans une zone jamais visit\u00e9e ne compte pas\n- D\u00e8s le premier wipe rachet\u00e9 : reprendre l'histoire, ou continuer pour tout effacer\n- La chance monte si vous cherchez longtemps : 1 sur 50, puis 25, puis 16\n\nVersion 21.2\n\n- Racheter les wipes : SELECT, Corriger. Un shiny attrap\u00e9, par l'un ou l'autre, efface un wipe. Un shiny chacun efface tout\n- \u00c0 trois wipes, la chasse rel\u00e8ve ceux qui sont tomb\u00e9s depuis la derni\u00e8re \u00e9preuve\n- Pendant la chasse : shiny \u00e0 1 sur 50\n- En combat, l'interface ne clignote plus \u00e0 chaque attaque\n\nVersion 21.1\n\n- R\u00e9par\u00e9 : le salon ne s'ouvrait plus (\u00ab M\u00e9moire insuffisante \u00bb, \u00ab Fil refus\u00e9 \u00bb), en Internet comme en local\n\nVersion 21\n\n- Vrai combat l'un contre l'autre dans le jeu, c\u00f4te \u00e0 c\u00f4te : SELECT, Duel, Vrai combat\n- Taux de capture en direct pour chaque sauvage : Pok\u00e9, Super et Hyper Ball\n- La vie de ton pote : ses coups, ses soins et ses K.O. s'affichent\n- Les captures se lient toutes seules. Pour changer : SELECT, Corriger, Bin\u00f4mes\n- M\u00eame surnom des deux c\u00f4t\u00e9s : lien d\u00e9finitif\n- Barres dans l'ordre de ton \u00e9quipe\n- Captures : 4 au d\u00e9but, puis 2 par \u00e9preuve, 3 si vous gal\u00e9rez\n- Difficult\u00e9 entre -10 et +10 %, plus bas seulement en secours\n- Shiny \u00e0 1 sur 50 apr\u00e8s 12 sauvages ou 5 dresseurs battus de suite\n- Bien moins d'annonces : seulement les utiles\n- Plus d'\u00e9criture sur la carte SD en plein combat",
-    "version": "22.3",
-    "last_updated": "2026-12-31 at 11:29 (UTC)",
+    "releasenotes": "Version 22.4\n\n- Musique du jeu trop faible ou coup\u00e9e : le jeu redonne tout seul le bon volume. Si \u00e7a arrive, ouvre et ferme le menu SELECT\n- Le mod se fait un peu plus de place en m\u00e9moire\n- Quelques retouches \u00e0 l'int\u00e9rieur\n- \u00c0 installer tous les deux, comme d'habitude\n\nVersion 22.3\n\n- R\u00e9par\u00e9 : la limite de niveau ne marchait plus quand le jeu d\u00e9marrait en mode prudent\n- Un Pok\u00e9mon au-dessus de la limite revient tout seul au niveau limite, hors combat. Sauvegarde apr\u00e8s\n- Un sac mal lu ne coupe plus la limite\n- Chance de shiny relue dans le jeu et affich\u00e9e pendant la chasse : SELECT, Corriger, Effacer un wipe\n\nVersion 22.2\n\n- Les d\u00e9g\u00e2ts de chaque attaque s'affichent, dans tous les combats : simple, double, m\u00eal\u00e9e\n- Tiens L pour tout acc\u00e9l\u00e9rer : combats, menus, promenade, cin\u00e9matiques. Sur New 3DS : ZL aussi\n- La musique revient presque tout de suite si elle se coupe apr\u00e8s le menu\n\nVersion 22.1\n\n- Pendant la chasse aux shiny, plus aucune capture : on s'entra\u00eene, et on met les shiny K.O.\n- Boutique : effacer un wipe pour 10 \u00e9clats, sans faire la chasse\n- Chaque nouveau troph\u00e9e donne 1 \u00e9clat\n- R\u00e9par\u00e9 : un son qui pouvait rester bloqu\u00e9\n- Le mode prend moins de m\u00e9moire\n\nVersion 22\n\n- Pok\u00e9mon Alpha : un sauvage sur quatorze est bien plus fort. Bats-le ou capture-le : 1 \u00e9clat\n- Missions surprises : de temps en temps, un d\u00e9fi \u00e0 faire \u00e0 deux en quelques minutes. R\u00e9ussi : 2 \u00e9clats chacun\n- Raid : un l\u00e9gendaire arrive chez vous deux. Un essai chacun, vos d\u00e9g\u00e2ts s'additionnent, personne ne meurt. Gagn\u00e9 : 5 \u00e9clats\n- Les \u00e9clats se d\u00e9pensent dans SELECT, \u00c9clats : parfum \u00e0 shiny, soin d'\u00e9quipe, une capture de plus pour vous deux\n- Bo\u00eete surprise : un cadeau pour ton pote. M\u00eame toi, tu ne sais pas ce qu'il y a dedans\n\nVersion 21.5\n\n- Apr\u00e8s un wipe, l'\u00e9quipe se rel\u00e8ve toute seule, avec ses li\u00e9s en face. Les morts des bo\u00eetes restent morts\n- \u00c0 trois wipes, la chasse aux shiny s'ouvre toute seule\n- Un shiny compte s'il est mis K.O. : un chacun, ou trois tout seul, ou deux fois le m\u00eame\n- Un wipe effac\u00e9 : la chasse s'arr\u00eate et l'histoire reprend\n- Chaque chasse est plus dure que la pr\u00e9c\u00e9dente. La premi\u00e8re : shiny \u00e0 1 sur 30\n- Une page qui explique tout : SELECT, Corriger, Effacer un wipe\n\nVersion 21.3\n\n- Pendant la chasse, l'histoire est ferm\u00e9e : dresseurs et boss imbattables\n- Un shiny attrap\u00e9 dans une zone jamais visit\u00e9e ne compte pas\n- D\u00e8s le premier wipe rachet\u00e9 : reprendre l'histoire, ou continuer pour tout effacer\n- La chance monte si vous cherchez longtemps : 1 sur 50, puis 25, puis 16\n\nVersion 21.2\n\n- Racheter les wipes : SELECT, Corriger. Un shiny attrap\u00e9, par l'un ou l'autre, efface un wipe. Un shiny chacun efface tout\n- \u00c0 trois wipes, la chasse rel\u00e8ve ceux qui sont tomb\u00e9s depuis la derni\u00e8re \u00e9preuve\n- Pendant la chasse : shiny \u00e0 1 sur 50\n- En combat, l'interface ne clignote plus \u00e0 chaque attaque\n\nVersion 21.1\n\n- R\u00e9par\u00e9 : le salon ne s'ouvrait plus (\u00ab M\u00e9moire insuffisante \u00bb, \u00ab Fil refus\u00e9 \u00bb), en Internet comme en local\n\nVersion 21\n\n- Vrai combat l'un contre l'autre dans le jeu, c\u00f4te \u00e0 c\u00f4te : SELECT, Duel, Vrai combat\n- Taux de capture en direct pour chaque sauvage : Pok\u00e9, Super et Hyper Ball\n- La vie de ton pote : ses coups, ses soins et ses K.O. s'affichent\n- Les captures se lient toutes seules. Pour changer : SELECT, Corriger, Bin\u00f4mes\n- M\u00eame surnom des deux c\u00f4t\u00e9s : lien d\u00e9finitif\n- Barres dans l'ordre de ton \u00e9quipe\n- Captures : 4 au d\u00e9but, puis 2 par \u00e9preuve, 3 si vous gal\u00e9rez\n- Difficult\u00e9 entre -10 et +10 %, plus bas seulement en secours\n- Shiny \u00e0 1 sur 50 apr\u00e8s 12 sauvages ou 5 dresseurs battus de suite\n- Bien moins d'annonces : seulement les utiles\n- Plus d'\u00e9criture sur la carte SD en plein combat",
+    "version": "22.4",
+    "last_updated": "2026-12-31 at 12:53 (UTC)",
     "category": [
      "utility"
     ],
@@ -66,22 +66,22 @@
     "stars": 0,
     "title_ids": []
    },
-   "1 - Installer la version 22.3": {
+   "1 - Installer la version 22.4": {
+    "size": "2.0 MB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r22.4.3gx",
+      "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
+     }
+    ]
+   },
+   "2 - Secours : revenir \u00e0 la 22.3": {
     "size": "2.0 MB",
     "script": [
      {
       "type": "downloadFile",
       "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r22.3.3gx",
-      "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
-     }
-    ]
-   },
-   "2 - Secours : revenir \u00e0 la 22.2": {
-    "size": "2.0 MB",
-    "script": [
-     {
-      "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/SoulLink-r22.2.3gx",
       "output": "/luma/plugins/00040000001B5000/SoulLink.3gx"
      }
     ]
