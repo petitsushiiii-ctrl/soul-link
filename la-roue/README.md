@@ -6,8 +6,17 @@ Un mod pour **Pokémon Rubis Oméga** sur 3DS. Une roue de fête foraine décide
 
 - La roue tourne à chaque ville, à chaque badge, et **en plein combat** quand un de tes Pokémon tombe.
 - Pokémon sauvages, dresseurs et trois premiers Pokémon au hasard. Les dresseurs sont toujours au moins aussi durs que les vrais.
-- Quitte ou double, boîtes surprises, pactes, 48 badges, un cimetière.
-- Cinq façons de jouer à plusieurs : tous ensemble, chacun pour soi, la chaîne, le traître, deux contre deux.
+- **Elle te juge.** Plus c'est facile pour toi, plus elle est cruelle, et plus les dresseurs sont forts. Tu souffres ? Elle se calme.
+- **Une roue à chaque nouvelle route** : « attrape le 3e, pas un autre », un seul type, deux captures, route fermée. Jamais d'ordre de capture si tu n'as pas de Balls.
+- **Une roue en plein combat** : 69 effets, des bons et des mauvais, entre deux tours.
+- Des roues bizarres (brouillard, à l'envers, folle, endormie) et une petite roue dans la grande.
+- **318 idées** de défis et de sorts : chrono, chasse, pactes imposés, malédictions, bénédictions.
+- Le Forain s'énerve quand personne ne meurt. Et la nuit, après 23 heures, il est chez lui.
+- Des roues rares : la **roue d'or** quand tu souffres, la **roue noire** quand tu frimes.
+- **Tes héros comptent** : à 25 K.O., un Pokémon devient vétéran et la roue le respecte. S'il meurt, il te laisse quelque chose.
+- Dix victoires de suite sans perdre personne : elle te paie, et elle s'en souvient.
+- Quitte ou double, boîtes surprises, 48 badges, un cimetière.
+- Six façons de jouer à plusieurs : tous ensemble, chacun pour soi, la chaîne, le traître, deux contre deux, et **le duel** : à deux, tu gagnes des pièces et tu paies pour pourrir la partie de l'autre. 47 articles : patate chaude, prime sur la tête d'un Pokémon, pari sur sa chute, malédiction refilée, moquerie… Le dernier debout gagne ; si vous finissez tous les deux, un dernier défi décide : la belle.
 - À plusieurs, un menu spécial avec SELECT : toi contre l'autre, son équipe et ses attaques, la course, et ce qui vient de lui arriver.
 - **Quatre billets, quatre parties** : chacun a sa sauvegarde, ses Pokémon de départ, ses sauvages et ses dresseurs. Une en solo, une avec tes potes, et tu passes de l'une à l'autre quand tu veux.
 - Un seul Pokémon par zone, et un niveau maximum à ne pas dépasser.
@@ -22,6 +31,13 @@ Il te faut une 3DS avec Luma3DS et ton propre Pokémon Rubis Oméga, à jour en 
 
 ![QR code](images/QR-La-Roue.png)
 
+## Le mettre à jour
+1. Dans Universal-Updater, choisis le magasin La Roue et appuie sur START pour rafraîchir la liste.
+2. Ouvre La Roue, puis « Mettre à jour le mod seulement ». Fais-le même si aucune mise à jour n'est signalée.
+3. Lance le jeu : le message du début et le menu SELECT doivent dire **La Roue 1.5**.
+
+Une partie de la 1.4 continue dans la 1.5. Une copie de l'ancienne reste sur la carte SD (`avant-1.5-billet…`).
+
 ## Changer de partie
 1. **Sauvegarde dans le jeu.** Ce qui n'est pas sauvegardé est perdu.
 2. SELECT, La Caisse, Mes billets, et touche deux fois le billet que tu veux (un billet vierge commence une partie neuve).
@@ -30,11 +46,13 @@ Il te faut une 3DS avec Luma3DS et ton propre Pokémon Rubis Oméga, à jour en 
 La partie que tu avais avant la 1.4 reste sur son billet. Chaque partie rangée est copiée sur la carte SD et relue avant que le jeu n'y touche. Ce changement passe tous les essais simulés, coupures de courant comprises, mais n'a pas encore été essayé sur une vraie console : garde une copie de ta sauvegarde (avec Checkpoint, par exemple) avant le premier échange.
 
 ## Jouer à plusieurs
-1. Tout le monde installe **la même version** (la 1.4).
+1. Tout le monde installe **la même version** (la 1.5 : une 1.4 et une 1.5 ne se voient pas).
 2. Le premier ouvre SELECT, La Caisse, Mes billets, un billet vierge, puis Salon. Si une partie est déjà en cours, le jeu se ferme et repart sur une partie neuve : SELECT ouvre alors le salon. Il choisit comment vous vous reliez : Internet, même box, ou côte à côte.
 3. Les autres prennent Rejoindre et tapent son code. Ils n'ont rien d'autre à régler.
 
-La connexion refaite dans la 1.3 passe tous les essais simulés, mais n'a pas encore été essayée sur deux vraies consoles : si elle coince, le salon écrit pourquoi.
+La 1.5 corrige un cas où le salon s'ouvrait sans jamais lancer la connexion. Tout passe les essais simulés, mais rien n'a encore été essayé sur deux vraies consoles : si ça coince, le salon écrit pourquoi, et RELANCER refait la connexion.
+
+Le duel, la roue du combat et les autres nouveautés de la 1.5 passent tous les essais simulés, mais n'ont pas encore été essayés sur une vraie console.
 
 ## Attention
 Quand tu perds ton dernier cœur pour de bon, le mod **efface la sauvegarde de cette partie**. Une copie reste sur la carte SD, et les autres billets ne bougent pas.
