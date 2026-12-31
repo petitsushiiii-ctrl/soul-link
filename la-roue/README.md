@@ -34,7 +34,7 @@ Il te faut une 3DS avec Luma3DS et ton propre Pokémon Rubis Oméga, à jour en 
 ## Le mettre à jour
 1. Dans Universal-Updater, choisis le magasin La Roue et appuie sur START pour rafraîchir la liste.
 2. Ouvre La Roue, puis « Mettre à jour le mod seulement ». Fais-le même si aucune mise à jour n'est signalée.
-3. Lance le jeu : le message du début et le menu SELECT doivent dire **La Roue 1.6**.
+3. Lance le jeu : le message du début et le menu SELECT doivent dire **La Roue 1.61**.
 
 Une partie de la 1.4 continue dans la 1.5. Une copie de l'ancienne reste sur la carte SD (`avant-1.5-billet…`).
 
@@ -46,9 +46,10 @@ Une partie de la 1.4 continue dans la 1.5. Une copie de l'ancienne reste sur la 
 La partie que tu avais avant la 1.4 reste sur son billet. Chaque partie rangée est copiée sur la carte SD et relue avant que le jeu n'y touche. Ce changement passe tous les essais simulés, coupures de courant comprises, mais n'a pas encore été essayé sur une vraie console : garde une copie de ta sauvegarde (avec Checkpoint, par exemple) avant le premier échange.
 
 ## Jouer à plusieurs
-1. Tout le monde installe **la même version** (la 1.6 et la 1.55 vont ensemble ; une 1.5 peut jouer avec elles, mais ne suit pas un changement de liaison).
+1. Tout le monde installe **la 1.61** : avant elle, le côte à côte ne pouvait pas tenir.
 2. Le premier ouvre SELECT, La Caisse, Mes billets, un billet vierge, puis Salon. Si une partie est déjà en cours, le jeu se ferme et repart sur une partie neuve : SELECT ouvre alors le salon. Il choisit comment vous vous reliez : Internet, même box, ou côte à côte.
 3. Les autres prennent Rejoindre et tapent son code. Ils n'ont rien d'autre à régler.
+4. Une fois la partie créée, **relancez le jeu une fois** : le mod prend alors le réseau avant lui. L'écran LIAISON doit dire « Réseau réservé pour vous, avant le jeu. »
 
 La 1.5 corrige un cas où le salon s'ouvrait sans jamais lancer la connexion. Tout passe les essais simulés, mais rien n'a encore été essayé sur deux vraies consoles : si ça coince, le salon écrit pourquoi, et RELANCER refait la connexion.
 

@@ -6,7 +6,7 @@
   "file": "la-roue.unistore",
   "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/la-roue.unistore",
   "version": 3,
-  "revision": 6
+  "revision": 7
  },
  "storeContent": [
   {
@@ -14,9 +14,9 @@
     "title": "La Roue - Rubis Omega",
     "author": "La Roue",
     "description": "Une roue de f\u00eate foraine d\u00e9cide de tout. De 1 \u00e0 4 joueurs.\n\nATTENTION : si tu perds ton dernier c\u0153ur, le mod efface pour de vrai la sauvegarde de cette partie.",
-    "releasenotes": "Version 1.6\n\n- La 3D : la roue, le Forain et les grandes sc\u00e8nes ont du relief sur l'\u00e9cran du haut. Le curseur 3D r\u00e8gle la force, \u00e0 z\u00e9ro tout est plat\n- On sait enfin si on est reli\u00e9 : le jeu le dit au lancement, quand \u00e7a coupe et quand \u00e7a revient. L'\u00e9cran LIAISON montre chaque \u00e9tape en direct\n- Salon et liaison refaits, plus clairs. Au relancement, la connexion revient toute seule\n- Nouveau menu \u00e0 plusieurs : plus sobre, vous deux face \u00e0 face, et tout \u00e0 une touche\n- L et R passent du face \u00e0 face \u00e0 la course et aux nouvelles\n- Ta partie continue, rien ne s'efface. La 1.55 et la 1.6 jouent ensemble\n- La 3D n'a pas encore \u00e9t\u00e9 essay\u00e9e sur une vraie console : si l'image est bizarre, mets le curseur \u00e0 z\u00e9ro avant la sc\u00e8ne",
-    "version": "1.6",
-    "last_updated": "2026-12-31 at 15:12 (UTC)",
+    "releasenotes": "Version 1.61\n\n- C\u00f4te \u00e0 c\u00f4te : le mod coupait lui-m\u00eame votre liaison toutes les secondes. Corrig\u00e9\n- Le r\u00e9seau est r\u00e9serv\u00e9 pour vous d\u00e8s le lancement, avant que le jeu ne le prenne. Relancez le jeu une fois apr\u00e8s avoir cr\u00e9\u00e9 la partie\n- New 3DS : correction d'une cause possible du jeu fig\u00e9 en quittant le menu\n- Ces trois corrections passent les essais simul\u00e9s, pas encore une vraie console\n\nDepuis la 1.6\n\n- La 3D : la roue, le Forain et les grandes sc\u00e8nes ont du relief sur l'\u00e9cran du haut. Le curseur 3D r\u00e8gle la force, \u00e0 z\u00e9ro tout est plat\n- On sait enfin si on est reli\u00e9 : le jeu le dit au lancement, quand \u00e7a coupe et quand \u00e7a revient. L'\u00e9cran LIAISON montre chaque \u00e9tape en direct\n- Salon et liaison refaits, plus clairs. Au relancement, la connexion revient toute seule\n- Nouveau menu \u00e0 plusieurs : plus sobre, vous deux face \u00e0 face, et tout \u00e0 une touche\n- L et R passent du face \u00e0 face \u00e0 la course et aux nouvelles\n- Ta partie continue, rien ne s'efface. Mettez tous la 1.61\n- La 3D n'a pas encore \u00e9t\u00e9 essay\u00e9e sur une vraie console : si l'image est bizarre, mets le curseur \u00e0 z\u00e9ro avant la sc\u00e8ne",
+    "version": "1.61",
+    "last_updated": "2026-12-31 at 15:26 (UTC)",
     "category": [
      "utility"
     ],
@@ -32,7 +32,7 @@
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.6.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.61.3gx",
       "output": "/luma/plugins/000400000011C400/LaRoue.3gx"
      },
      {
@@ -52,7 +52,7 @@
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.6.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.61.3gx",
       "output": "/luma/plugins/000400000011C400/LaRoue.3gx"
      }
     ]
