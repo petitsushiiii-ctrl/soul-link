@@ -6,7 +6,7 @@
   "file": "la-roue.unistore",
   "url": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/la-roue.unistore",
   "version": 3,
-  "revision": 5
+  "revision": 6
  },
  "storeContent": [
   {
@@ -14,9 +14,9 @@
     "title": "La Roue - Rubis Omega",
     "author": "La Roue",
     "description": "Une roue de f\u00eate foraine d\u00e9cide de tout. De 1 \u00e0 4 joueurs.\n\nATTENTION : si tu perds ton dernier c\u0153ur, le mod efface pour de vrai la sauvegarde de cette partie.",
-    "releasenotes": "Version 1.55\n\n- Le jeu ne peut plus couper le r\u00e9seau : double protection, et un gardien qui surveille chaque seconde\n- Une coupure est vue en quelques secondes et la connexion repart toute seule, aussi en m\u00eame box\n- Bouton LIAISON : passe d'Internet \u00e0 m\u00eame box ou c\u00f4te \u00e0 c\u00f4te en pleine partie, les autres suivent\n- Si personne ne suit, retour tout seul \u00e0 la liaison d'avant\n- Fini les deux joueurs qui s'appellent Toi\n- Ta partie de la 1.5 continue, rien ne s'efface\n- \u00c0 plusieurs, mettez tous la 1.55\n- Pas encore essay\u00e9 sur une vraie console",
-    "version": "1.55",
-    "last_updated": "2026-12-31 at 14:50 (UTC)",
+    "releasenotes": "Version 1.6\n\n- La 3D : la roue, le Forain et les grandes sc\u00e8nes ont du relief sur l'\u00e9cran du haut. Le curseur 3D r\u00e8gle la force, \u00e0 z\u00e9ro tout est plat\n- On sait enfin si on est reli\u00e9 : le jeu le dit au lancement, quand \u00e7a coupe et quand \u00e7a revient. L'\u00e9cran LIAISON montre chaque \u00e9tape en direct\n- Salon et liaison refaits, plus clairs. Au relancement, la connexion revient toute seule\n- Nouveau menu \u00e0 plusieurs : plus sobre, vous deux face \u00e0 face, et tout \u00e0 une touche\n- L et R passent du face \u00e0 face \u00e0 la course et aux nouvelles\n- Ta partie continue, rien ne s'efface. La 1.55 et la 1.6 jouent ensemble\n- La 3D n'a pas encore \u00e9t\u00e9 essay\u00e9e sur une vraie console : si l'image est bizarre, mets le curseur \u00e0 z\u00e9ro avant la sc\u00e8ne",
+    "version": "1.6",
+    "last_updated": "2026-12-31 at 15:12 (UTC)",
     "category": [
      "utility"
     ],
@@ -32,7 +32,7 @@
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.55.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.6.3gx",
       "output": "/luma/plugins/000400000011C400/LaRoue.3gx"
      },
      {
@@ -52,7 +52,7 @@
     "script": [
      {
       "type": "downloadFile",
-      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.55.3gx",
+      "file": "https://raw.githubusercontent.com/petitsushiiii-ctrl/soul-link/main/la-roue/LaRoue-r1.6.3gx",
       "output": "/luma/plugins/000400000011C400/LaRoue.3gx"
      }
     ]
