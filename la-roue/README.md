@@ -4,11 +4,14 @@ Un mod pour **Pokémon Rubis Oméga** sur 3DS. Une roue de fête foraine décide
 
 ![La roue de la ville](images/ville.gif)
 
-- La roue tourne à chaque ville, à chaque badge, et **en plein combat** quand un de tes Pokémon tombe.
-- Pokémon sauvages, dresseurs et trois premiers Pokémon au hasard. Les dresseurs sont toujours au moins aussi durs que les vrais.
+- La roue tourne à chaque ville, à chaque badge, et **en plein combat** quand un de tes Pokémon tombe. Elle ne part jamais seule, et elle dit toujours pourquoi.
+- **Le but** : huit badges, la Ligue, puis le Forain en personne. Bats-le, et tu es libre.
+- **Elle explique tout** : une petite cinématique au début, une carte la première fois qu'une nouveauté arrive, et un grand topo dans les règles. Tout se passe d'un bouton.
+- Les nouveautés arrivent badge après badge : au début, tu joues surtout ton histoire.
+- Pokémon sauvages, dresseurs, trois premiers Pokémon, cadeaux, talents et évolutions au hasard. Les dresseurs sont toujours au moins aussi durs que les vrais.
 - **Elle te juge.** Plus c'est facile pour toi, plus elle est cruelle, et plus les dresseurs sont forts. Tu souffres ? Elle se calme.
-- **Une roue à chaque nouvelle route** : « attrape le 3e, pas un autre », un seul type, deux captures, route fermée. Jamais d'ordre de capture si tu n'as pas de Balls.
-- **Une roue en plein combat** : 69 effets, des bons et des mauvais, entre deux tours.
+- **Dès cinq badges, certaines routes ont leur roue** : « attrape le 3e, pas un autre », un seul type, deux captures, route fermée. Jamais d'ordre de capture si tu n'as pas de Balls.
+- **Une petite roue en plein combat** : des dizaines d'effets, un seul à la fois, avec ce qui est interdit et jusqu'à quand. Tes objets y passent aussi : presque toujours oui, parfois doublés, rarement ratés.
 - Des roues bizarres (brouillard, à l'envers, folle, endormie) et une petite roue dans la grande.
 - **318 idées** de défis et de sorts : chrono, chasse, pactes imposés, malédictions, bénédictions.
 - Le Forain s'énerve quand personne ne meurt. Et la nuit, après 23 heures, il est chez lui.
@@ -34,9 +37,9 @@ Il te faut une 3DS avec Luma3DS et ton propre Pokémon Rubis Oméga, à jour en 
 ## Le mettre à jour
 1. Dans Universal-Updater, choisis le magasin La Roue et appuie sur START pour rafraîchir la liste.
 2. Ouvre La Roue, puis « Mettre à jour le mod seulement ». Fais-le même si aucune mise à jour n'est signalée.
-3. Lance le jeu : le message du début et le menu SELECT doivent dire **La Roue 1.61**.
+3. Lance le jeu : le message du début et le menu SELECT doivent dire **La Roue 1.7**.
 
-Une partie de la 1.4 continue dans la 1.5. Une copie de l'ancienne reste sur la carte SD (`avant-1.5-billet…`).
+Une partie de la 1.4 ou plus continue dans la 1.7. Les talents, les évolutions et les cadeaux se mélangent au premier lancement : éteins le jeu et relance-le une fois. Une copie de l'ancienne reste sur la carte SD (`avant-1.5-billet…`).
 
 ## Changer de partie
 1. **Sauvegarde dans le jeu.** Ce qui n'est pas sauvegardé est perdu.
@@ -46,10 +49,10 @@ Une partie de la 1.4 continue dans la 1.5. Une copie de l'ancienne reste sur la 
 La partie que tu avais avant la 1.4 reste sur son billet. Chaque partie rangée est copiée sur la carte SD et relue avant que le jeu n'y touche. Ce changement passe tous les essais simulés, coupures de courant comprises, mais n'a pas encore été essayé sur une vraie console : garde une copie de ta sauvegarde (avec Checkpoint, par exemple) avant le premier échange.
 
 ## Jouer à plusieurs
-1. Tout le monde installe **la 1.61** : avant elle, le côte à côte ne pouvait pas tenir.
+1. Tout le monde installe **la 1.7** : la même version pour tous.
 2. Le premier ouvre SELECT, La Caisse, Mes billets, un billet vierge, puis Salon. Si une partie est déjà en cours, le jeu se ferme et repart sur une partie neuve : SELECT ouvre alors le salon. Il choisit comment vous vous reliez : Internet, même box, ou côte à côte.
 3. Les autres prennent Rejoindre et tapent son code. Ils n'ont rien d'autre à régler.
-4. Une fois la partie créée, **relancez le jeu une fois** : le mod prend alors le réseau avant lui. L'écran LIAISON doit dire « Réseau réservé pour vous, avant le jeu. »
+4. En côte à côte, une fois la partie créée, **relancez le jeu une fois** : le mod prend alors le sans-fil avant lui. L'écran LIAISON doit dire « Sans-fil réservé pour vous, avant le jeu. »
 
 La 1.5 corrige un cas où le salon s'ouvrait sans jamais lancer la connexion. Tout passe les essais simulés, mais rien n'a encore été essayé sur deux vraies consoles : si ça coince, le salon écrit pourquoi, et RELANCER refait la connexion.
 
