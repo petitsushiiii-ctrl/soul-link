@@ -8,7 +8,8 @@ Un mod pour **Pokémon Rubis Oméga** sur 3DS. Une roue de fête foraine décide
 - **Le but** : huit badges, la Ligue, puis le Forain en personne. Bats-le, et tu es libre.
 - **Elle explique tout** : une petite cinématique au début, une carte la première fois qu'une nouveauté arrive, et un grand topo dans les règles. Tout se passe d'un bouton.
 - Les nouveautés arrivent badge après badge : au début, tu joues surtout ton histoire.
-- Pokémon sauvages, dresseurs, trois premiers Pokémon, cadeaux, talents et évolutions au hasard. Les dresseurs sont toujours au moins aussi durs que les vrais.
+- Pokémon sauvages, dresseurs, trois premiers Pokémon, cadeaux, talents et évolutions au hasard. Les dresseurs ont toujours des Pokémon au moins aussi forts que les vrais.
+- **Un début doux, puis ça mord** : avant le premier badge, les dresseurs tapent moins fort, la roue du cœur pardonne plus, et un Pokémon presque sans attaque en reçoit une. Dès le deuxième badge, c'est du sérieux.
 - **Elle te juge.** Plus c'est facile pour toi, plus elle est cruelle, et plus les dresseurs sont forts. Tu souffres ? Elle se calme.
 - **Les sauvages : n'importe lequel des 721**, légendaires compris, au niveau de la zone. **Chaque endroit a sa loi** : la roue choisit, tu choisis, ou c'est un seul numéro.
 - **Le ticket de capture** : un au début, un par badge, trois au plus. SELECT en combat, et le sauvage est à toi. Encore SELECT avant de lancer une Ball : c'est annulé, et le ticket revient.
@@ -39,9 +40,9 @@ Il te faut une 3DS avec Luma3DS et ton propre Pokémon Rubis Oméga, à jour en 
 ## Le mettre à jour
 1. Dans Universal-Updater, choisis le magasin La Roue et appuie sur START pour rafraîchir la liste.
 2. Ouvre La Roue, puis « Mettre à jour le mod seulement ». Fais-le même si aucune mise à jour n'est signalée.
-3. Lance le jeu : le message du début et le menu SELECT doivent dire **La Roue 1.74**.
+3. Lance le jeu : le message du début et le menu SELECT doivent dire **La Roue 1.75**.
 
-Une partie de la 1.4 ou plus continue dans la 1.74. Les talents, les évolutions et les cadeaux se mélangent au premier lancement : éteins le jeu et relance-le une fois. Une copie de l'ancienne reste sur la carte SD (`avant-1.5-billet…`).
+Une partie de la 1.4 ou plus continue dans la 1.75. Les talents, les évolutions et les cadeaux se mélangent au premier lancement : éteins le jeu et relance-le une fois. Une copie de l'ancienne reste sur la carte SD (`avant-1.5-billet…`).
 
 ## Changer de partie
 1. **Sauvegarde dans le jeu.** Ce qui n'est pas sauvegardé est perdu.
@@ -51,7 +52,7 @@ Une partie de la 1.4 ou plus continue dans la 1.74. Les talents, les évolutions
 La partie que tu avais avant la 1.4 reste sur son billet. Chaque partie rangée est copiée sur la carte SD et relue avant que le jeu n'y touche. Ce changement passe tous les essais simulés, coupures de courant comprises, mais n'a pas encore été essayé sur une vraie console : garde une copie de ta sauvegarde (avec Checkpoint, par exemple) avant le premier échange.
 
 ## Jouer à plusieurs
-1. Tout le monde installe **la 1.74** : la même version pour tous.
+1. Tout le monde installe **la 1.75** : la même version pour tous.
 2. Le premier ouvre SELECT, La Caisse, Mes billets, un billet vierge, puis Salon. Si une partie est déjà en cours, le jeu se ferme et repart sur une partie neuve : SELECT ouvre alors le salon. Il choisit comment vous vous reliez : Internet, même box, ou côte à côte.
 3. Les autres prennent Rejoindre et tapent son code. Ils n'ont rien d'autre à régler.
 4. En côte à côte, une fois la partie créée, **relancez le jeu une fois** : le mod prend alors le sans-fil avant lui. L'écran LIAISON doit dire « Sans-fil réservé pour vous, avant le jeu. »
